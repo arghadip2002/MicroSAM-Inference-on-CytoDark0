@@ -1,0 +1,2 @@
+magnification,resolution,images_total_pairs,images_successful,images_failed,GT_instances_total,pred_instances_total,TP_total,FP_total,FN_total,micro_pixel_Dice,micro_pixel_IoU,micro_pixel_precision,micro_pixel_recall,micro_instance_precision,micro_instance_recall,micro_instance_F1,micro_PQ,micro_SQ,micro_RQ
+40x,1024x1024,232,232,0,36358,48104,30551,17553,5807,0.8117125329381301,0.68309441565108,0.7904108721581151,0.834194158137434,0.6351031099284883,0.8402827438252929,0.723425919348346,0.5670540952882331,0.7838454223468093,0.723425919348346

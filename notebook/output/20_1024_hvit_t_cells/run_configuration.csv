@@ -1,0 +1,2 @@
+model_type,segmentation_mode,device,torch_version,cuda_available,magnification,resolution,foreground_threshold,boundary_mask_threshold,min_size,iou_threshold_for_instance_detection,max_images
+hvit_t_cells,ais,cuda,2.15.0,True,20,1024x1024,0.5,0.5,25,0.5,

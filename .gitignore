@@ -1,7 +1,7 @@
 cytoDArk0/
 dataset/
 .vscode/
-MicroSAM_Results/
+predictions/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
